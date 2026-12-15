@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+
+# Node / Angular
+node_modules/
+dist/
+out-tsc/
+coverage/
+.angular/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

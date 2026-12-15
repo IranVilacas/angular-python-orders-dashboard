@@ -1,0 +1,2 @@
+# No third-party dependencies: the backend uses only the Python 3.10+
+# standard library (http.server, sqlite3, json).
